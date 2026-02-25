@@ -13,4 +13,4 @@ This is my personal portfolio website.
 
 ## Status
 Home & About sections completed.
-Projects section in progress.
+Projects section in progress..
