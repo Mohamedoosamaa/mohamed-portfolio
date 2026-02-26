@@ -457,7 +457,8 @@ img {
               var(--body-color)95%);
 }
 /*=============== PROJECTS ===============*/
-.projects .section__title{
+.projects,
+.section__title{
   text-align: initial;
   margin-left: 1.5rem;
 }
@@ -477,7 +478,9 @@ img {
   bottom: 0;
 }
 
-.projects__number, .projects__data, .projects__image {
+.projects__number,
+.projects__data,
+.projects__image {
   position: relative;
   z-index: 1;
 }
@@ -514,6 +517,8 @@ img {
 .projects__img{
   border-radius: 1.5rem;
 }
+
+
 .projects__title {
   font-size: var(--h2-font-size);
   margin-bottom: 1rem;
@@ -540,7 +545,8 @@ img {
   box-shadow: 0 0 24px var(--first-color);
 }
 
-.projects__card:hover .projects__button {
+.projects__card:hover, 
+.projects__button {
   opacity: 1;
   pointer-events: initial;
 }
